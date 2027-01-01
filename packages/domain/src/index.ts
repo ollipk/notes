@@ -8,6 +8,7 @@ export * from './key';
 export * from './parseTuneVariant';
 export * from './pitch';
 export * from './pitchDetection';
+export * from './practice';
 export * from './result';
 export * from './scoreAbc';
 export * from './search';
