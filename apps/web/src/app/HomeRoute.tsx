@@ -4,7 +4,7 @@ import { useNavigate, useSearchParams } from 'react-router';
 import { searchTunes, type Tune } from '@notes/domain';
 import { HomePage } from '../ui/HomePage';
 import type { LanguageCode } from '../ui/LanguageSelect';
-import { tuneHref, tunePath } from './routes';
+import { PRACTICE_HREF, tuneHref, tunePath } from './routes';
 
 /**
  * `/#/?q=<query>`. The query lives in the URL, so going back from a tune shows the same results
@@ -47,6 +47,7 @@ export function HomeRoute({
       }}
       onOpenTune={(id) => navigate(tunePath(id))}
       tuneHref={tuneHref}
+      practiceHref={PRACTICE_HREF}
     />
   );
 }

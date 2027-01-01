@@ -7,6 +7,10 @@ export const controlClass = `${controlBase} px-3`;
 /** A button with an icon and a text label. */
 export const textButtonClass = `${controlBase} inline-flex items-center gap-2 px-4`;
 
+/** The one main action of a page. */
+export const primaryButtonClass =
+  'inline-flex min-h-16 items-center justify-center rounded-lg bg-amber-700 px-4 text-xl font-semibold text-white focus:ring-2 focus:ring-amber-600 focus:ring-offset-2 focus:outline-none disabled:opacity-40 dark:bg-amber-500 dark:text-stone-950';
+
 export const iconButtonClass = `${controlBase} inline-flex min-w-12 items-center justify-center px-2`;
 
 /** An icon button without a border, e.g. "back" in the header. */

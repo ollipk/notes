@@ -12,7 +12,8 @@ It is built for phones and tablets at group sessions, and runs as a static site 
 > it back at a slower tempo from the bar at the bottom of the screen. The tune page keeps the
 > screen on, has a full-screen mode for reading and prints cleanly on A4 or Letter. Accompanists
 > can show the chords with the notes or as a chord chart, play along with an accompaniment, and see
-> guitar capo shapes; the choice is remembered on the device.
+> guitar capo shapes; the choice is remembered on the device. Flute players can practise holding a
+> single note in tune with a tuner and a reference tone.
 
 ## Quick start
 
@@ -39,6 +40,7 @@ The repository is an npm workspaces monorepo
 apps/web/                The web app (@notes/web)
   src/ui/                React components. All text via i18n.
   src/ui/abc/            The only code that uses abcjs (sheet music, playback), loaded lazily.
+  src/ui/audio/          Microphone and reference tone for intonation practice.
   src/app/               Entry point, router, i18n initialization, composition.
   src/locales/           en.json (source of truth), fi.json
   tests/                 Tune data validation (tunes/ on disk, with an abcjs parse check)

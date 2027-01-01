@@ -142,5 +142,68 @@
   },
   "capo": {
     "banner": "Capo {{capo}} · play {{shape}} shapes"
+  },
+  "practice": {
+    "title": "Practice",
+    "note": "Note",
+    "lower": "Lower note",
+    "higher": "Higher note",
+    "noteName": {
+      "c": "C{{octave}}",
+      "cSharp": "C♯{{octave}}",
+      "d": "D{{octave}}",
+      "eFlat": "E♭{{octave}}",
+      "e": "E{{octave}}",
+      "f": "F{{octave}}",
+      "fSharp": "F♯{{octave}}",
+      "g": "G{{octave}}",
+      "gSharp": "G♯{{octave}}",
+      "a": "A{{octave}}",
+      "bFlat": "B♭{{octave}}",
+      "b": "B{{octave}}"
+    },
+    "fullNoteName": "{{name}}",
+    "ready": "Press Start and play",
+    "playNow": "Play {{note}}",
+    "tonePlaying": "Listen…",
+    "start": "Start",
+    "stop": "Stop",
+    "playTone": "Hear the note",
+    "stopTone": "Stop the sound",
+    "meter": "Tuning",
+    "cents": "{{cents}} cents",
+    "intonation": {
+      "inTune": "In tune",
+      "sharp": "Sharp",
+      "flat": "Flat"
+    },
+    "flatEnd": "♭ flat",
+    "sharpEnd": "sharp ♯",
+    "otherNote": "You are playing {{note}}",
+    "result": {
+      "label": "Result",
+      "heading": "Your {{note}}",
+      "inTune": "In tune {{share}} of the time",
+      "average": {
+        "sharp_one": "On average {{count}} cent sharp",
+        "sharp_other": "On average {{count}} cents sharp",
+        "flat_one": "On average {{count}} cent flat",
+        "flat_other": "On average {{count}} cents flat"
+      },
+      "averageExact": "On average exactly in tune",
+      "played": "Played for {{seconds}} s",
+      "nothing": "The note was not heard long enough. Hold it for a few seconds, closer to the device."
+    },
+    "tolerance": "Counts as in tune",
+    "toleranceOption": "±{{cents}} cents",
+    "concertPitch": "Concert pitch (A4)",
+    "hertz": "{{hertz}} Hz",
+    "privacy": "The sound is analysed on your device. Nothing is recorded or sent.",
+    "error": {
+      "denied": "The microphone is blocked. Allow it for this site in your browser settings and try again.",
+      "notFound": "No microphone was found on this device.",
+      "unsupported": "This browser cannot use the microphone here.",
+      "failed": "The microphone could not be started. Another app may be using it."
+    }
   }
 }
