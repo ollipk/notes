@@ -16,12 +16,15 @@ describe('player settings', () => {
     vi.restoreAllMocks();
   });
 
-  it('defaults to notes and chords, melody, no capo, normal zoom', () => {
+  it('defaults to notes and chords, melody, no capo, normal zoom, and practising C♯5', () => {
     expect(readSettings()).toEqual({
       displayMode: 'notesAndChords',
       playbackMode: 'melody',
       capoShapes: false,
       zoomLevel: 2,
+      practiceNote: 73,
+      concertPitch: 440,
+      tuningTolerance: 10,
     });
   });
 
@@ -31,6 +34,9 @@ describe('player settings', () => {
       playbackMode: 'accompanimentOnly',
       capoShapes: true,
       zoomLevel: 4,
+      practiceNote: 85,
+      concertPitch: 442,
+      tuningTolerance: 5,
     };
     writeSettings(settings);
 
@@ -57,6 +63,22 @@ describe('player settings', () => {
       JSON.stringify({ version: 1, displayMode: 'chordChart', playbackMode: 'loud', zoomLevel: 9 }),
     );
     expect(readSettings()).toEqual({ ...DEFAULT_SETTINGS, displayMode: 'chordChart' });
+  });
+
+  it('keeps settings stored before practice was added', () => {
+    localStorage.setItem(
+      SETTINGS_STORAGE_KEY,
+      JSON.stringify({ version: 1, displayMode: 'notes', zoomLevel: 3 }),
+    );
+    expect(readSettings()).toEqual({ ...DEFAULT_SETTINGS, displayMode: 'notes', zoomLevel: 3 });
+  });
+
+  it('ignores practice settings out of range', () => {
+    localStorage.setItem(
+      SETTINGS_STORAGE_KEY,
+      JSON.stringify({ version: 1, practiceNote: 40, concertPitch: 415, tuningTolerance: 1 }),
+    );
+    expect(readSettings()).toEqual(DEFAULT_SETTINGS);
   });
 
   it('migrates the old zoom value and removes it', () => {
