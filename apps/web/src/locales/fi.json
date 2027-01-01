@@ -142,5 +142,68 @@
   },
   "capo": {
     "banner": "Capo {{capo}} · soita {{shape}}-otteilla"
+  },
+  "practice": {
+    "title": "Harjoittelu",
+    "note": "Sävel",
+    "lower": "Alempi sävel",
+    "higher": "Ylempi sävel",
+    "noteName": {
+      "c": "c{{linedOctave}}",
+      "cSharp": "cis{{linedOctave}}",
+      "d": "d{{linedOctave}}",
+      "eFlat": "es{{linedOctave}}",
+      "e": "e{{linedOctave}}",
+      "f": "f{{linedOctave}}",
+      "fSharp": "fis{{linedOctave}}",
+      "g": "g{{linedOctave}}",
+      "gSharp": "gis{{linedOctave}}",
+      "a": "a{{linedOctave}}",
+      "bFlat": "b{{linedOctave}}",
+      "b": "h{{linedOctave}}"
+    },
+    "fullNoteName": "{{name}} ({{international}})",
+    "ready": "Paina Aloita ja soita",
+    "playNow": "Soita {{note}}",
+    "tonePlaying": "Kuuntele…",
+    "start": "Aloita",
+    "stop": "Lopeta",
+    "playTone": "Kuuntele malli",
+    "stopTone": "Lopeta malli",
+    "meter": "Vire",
+    "cents": "{{cents}} senttiä",
+    "intonation": {
+      "inTune": "Vireessä",
+      "sharp": "Ylävireinen",
+      "flat": "Alavireinen"
+    },
+    "flatEnd": "♭ matala",
+    "sharpEnd": "korkea ♯",
+    "otherNote": "Soitat: {{note}}",
+    "result": {
+      "label": "Tulos",
+      "heading": "Sävelesi {{note}}",
+      "inTune": "Vireessä {{share}} ajasta",
+      "average": {
+        "sharp_one": "Keskimäärin {{count}} sentin ylävireinen",
+        "sharp_other": "Keskimäärin {{count}} senttiä ylävireinen",
+        "flat_one": "Keskimäärin {{count}} sentin alavireinen",
+        "flat_other": "Keskimäärin {{count}} senttiä alavireinen"
+      },
+      "averageExact": "Keskimäärin täsmälleen vireessä",
+      "played": "Soitit {{seconds}} s",
+      "nothing": "Säveltä ei kuulunut tarpeeksi pitkään. Soita sitä muutama sekunti lähempänä laitetta."
+    },
+    "tolerance": "Vireessä, kun poikkeama on enintään",
+    "toleranceOption": "±{{cents}} senttiä",
+    "concertPitch": "Viritystaso (a1)",
+    "hertz": "{{hertz}} Hz",
+    "privacy": "Ääni analysoidaan laitteellasi. Mitään ei tallenneta eikä lähetetä.",
+    "error": {
+      "denied": "Mikrofonin käyttö on estetty. Salli se tälle sivustolle selaimen asetuksista ja yritä uudelleen.",
+      "notFound": "Laitteesta ei löytynyt mikrofonia.",
+      "unsupported": "Tämä selain ei voi käyttää mikrofonia tällä sivulla.",
+      "failed": "Mikrofonia ei voitu käynnistää. Toinen sovellus saattaa käyttää sitä."
+    }
   }
 }

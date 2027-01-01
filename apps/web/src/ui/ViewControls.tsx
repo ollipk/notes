@@ -1,55 +1,7 @@
-import { useId } from 'react';
 import { useTranslation } from 'react-i18next';
+import { SegmentedControl } from './SegmentedControl';
 import { DISPLAY_MODES, PLAYBACK_MODES, type DisplayMode, type PlayerSettings } from './settings';
-import {
-  legendClass,
-  segmentClass,
-  segmentGroupClass,
-  switchClass,
-  switchRowClass,
-} from './styles';
-
-interface SegmentedControlProps<T extends string> {
-  label: string;
-  options: readonly T[];
-  value: T;
-  optionLabel: (option: T) => string;
-  isDisabled: (option: T) => boolean;
-  onChange: (option: T) => void;
-}
-
-/** A row of mutually exclusive options: radio buttons drawn as segments. */
-function SegmentedControl<T extends string>({
-  label,
-  options,
-  value,
-  optionLabel,
-  isDisabled,
-  onChange,
-}: SegmentedControlProps<T>) {
-  const name = useId();
-  return (
-    <fieldset className="flex flex-col gap-1">
-      <legend className={legendClass}>{label}</legend>
-      <div className={segmentGroupClass}>
-        {options.map((option) => (
-          <label key={option} className={segmentClass}>
-            <input
-              type="radio"
-              name={name}
-              value={option}
-              checked={option === value}
-              disabled={isDisabled(option)}
-              onChange={() => onChange(option)}
-              className="sr-only"
-            />
-            {optionLabel(option)}
-          </label>
-        ))}
-      </div>
-    </fieldset>
-  );
-}
+import { switchClass, switchRowClass } from './styles';
 
 interface ViewControlsProps {
   settings: PlayerSettings;
